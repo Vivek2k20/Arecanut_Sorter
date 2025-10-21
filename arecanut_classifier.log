@@ -1,0 +1,20 @@
+2025-10-21 15:50:02,469 - WARNING - No image files found in input
+2025-10-21 15:50:31,106 - INFO - Found 6 image files to process
+2025-10-21 15:50:31,141 - INFO - Image: dried_arecanut_1.jpg -> Brown
+2025-10-21 15:50:31,141 - INFO - Color distribution: {'Green': 0.0, 'Red': 54.290249433106574, 'Brown': 51.06122448979592}
+2025-10-21 15:50:31,144 - INFO - Copied dried_arecanut_1.jpg to Brown folder
+2025-10-21 15:50:31,144 - INFO - Image: dried_arecanut_2.jpg -> Brown
+2025-10-21 15:50:31,144 - INFO - Color distribution: {'Green': 0.0, 'Red': 54.306122448979586, 'Brown': 51.14512471655329}
+2025-10-21 15:50:31,151 - INFO - Copied dried_arecanut_2.jpg to Brown folder
+2025-10-21 15:50:31,153 - INFO - Image: fresh_arecanut_1.jpg -> Green
+2025-10-21 15:50:31,154 - INFO - Color distribution: {'Green': 54.93877551020409, 'Red': 0.0, 'Brown': 0.0}
+2025-10-21 15:50:31,158 - INFO - Copied fresh_arecanut_1.jpg to Green folder
+2025-10-21 15:50:31,162 - INFO - Image: fresh_arecanut_2.jpg -> Green
+2025-10-21 15:50:31,163 - INFO - Color distribution: {'Green': 54.93877551020409, 'Red': 0.0, 'Brown': 0.0}
+2025-10-21 15:50:31,165 - INFO - Copied fresh_arecanut_2.jpg to Green folder
+2025-10-21 15:50:31,167 - INFO - Image: semi_dried_arecanut_1.jpg -> Red
+2025-10-21 15:50:31,167 - INFO - Color distribution: {'Green': 0.0, 'Red': 54.89795918367347, 'Brown': 0.0}
+2025-10-21 15:50:31,171 - INFO - Copied semi_dried_arecanut_1.jpg to Red folder
+2025-10-21 15:50:31,175 - INFO - Image: semi_dried_arecanut_2.jpg -> Red
+2025-10-21 15:50:31,175 - INFO - Color distribution: {'Green': 0.0, 'Red': 54.888888888888886, 'Brown': 0.0}
+2025-10-21 15:50:31,178 - INFO - Copied semi_dried_arecanut_2.jpg to Red folder
